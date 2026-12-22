@@ -286,3 +286,179 @@ Today I practised four real-world Java programming problems:
 - Handling multiple conditions and mathematical calculations in Java.
 
 **Revision Goal:** Re-solve all four problems independently, understand the logic behind each condition, and practise explaining the approach during technical interviews.
+
+# Day 4 – Java Programming Practice
+
+  
+**Day:** 4  
+**Language:** Java  
+**Problems Covered:** 13, 14, 15
+
+---
+
+## 13. Exact Change Coin & Note Minimum Breakdown
+
+**Objective:** Calculate the change owed to a customer and distribute it using the minimum number of available Indian currency denominations.
+
+**Available Denominations:**
+
+₹500, ₹200, ₹100, ₹50, ₹20, ₹10, ₹5, ₹2, ₹1.
+
+**Sample Input:**
+```text
+Paid: Rs 2000
+Ticket Fare: Rs 637
+```
+
+**Calculation:**
+- Change = 2000 - 637 = ₹1363.
+- Use the largest denomination first, followed by smaller denominations.
+
+**Expected Output:**
+```text
+Change Owed: Rs 1363
+500x2 | 200x1 | 100x1 | 50x1 | 10x1 | 2x1 | 1x1
+```
+
+**Concepts Used:**
+- Arrays
+- Enhanced for loop
+- Greedy algorithm
+- Integer division (`/`)
+- Modulus operator (`%`)
+- Scanner class
+
+**Key Learning:**
+
+Use the greedy approach to select the largest possible denomination first. Division determines the number of notes, while modulus calculates the remaining amount.
+
+---
+
+## 14. Train Arrival 24-Hour Time Addition With Day Wrap
+
+**Objective:** Calculate the arrival time by adding travel duration to the departure time and determine the number of days crossed.
+
+**Sample Input:**
+```text
+Departure: 22:45
+Travel Duration: 195 minutes
+```
+
+**Important Formulas:**
+
+```java
+totalMinutes = hour * 60 + minute + duration;
+
+daysAhead = totalMinutes / 1440;
+
+remaining = totalMinutes % 1440;
+
+arrivalHour = remaining / 60;
+
+arrivalMinute = remaining % 60;
+```
+
+**Expected Output:**
+```text
+Arrival Time: 02:00 (+1 day)
+```
+
+**Concepts Used:**
+- Scanner class
+- Time conversion
+- Arithmetic operators
+- Integer division
+- Modulus operator
+- `printf("%02d")`
+- Input validation
+
+**Key Learning:**
+
+Convert the departure time into total minutes, add the travel duration, and use division and modulus to calculate the day offset and arrival time.
+
+---
+
+## 15. Parcel Delivery Priority Lane Score Assigner
+
+**Objective:** Calculate a parcel priority score based on delivery conditions and assign an urgency tier.
+
+**Priority Points:**
+
+| Condition | Points |
+|---|---:|
+| Fragile | +40 |
+| Perishable | +50 |
+| Express | +30 |
+| Distance above 200 km | +20 |
+
+**Priority Tiers:**
+
+| Score | Tier |
+|---|---|
+| 80 or above | Tier-1 Urgent |
+| 40–79 | Tier-2 Fast |
+| Below 40 | Tier-3 Standard |
+
+**Sample Input:**
+```text
+Fragile: Yes
+Perishable: No
+Express: Yes
+Distance: 250 km
+```
+
+**Calculation:**
+
+40 + 0 + 30 + 20 = 90
+
+**Expected Output:**
+```text
+Priority Score: 90 | Tier: Tier-1 Urgent
+```
+
+**Concepts Used:**
+- Boolean variables
+- Independent if statements
+- If-else-if ladder
+- `+=` compound assignment operator
+- `equalsIgnoreCase()`
+- Scanner class
+
+**Key Learning:**
+
+Use separate if statements because multiple conditions can be true simultaneously. Add all applicable points before determining the final priority tier.
+
+---
+
+## Day 4 – Important Java Concepts Revised
+
+| Java Concept | Application |
+|---|---|
+| Arrays | Storing currency denominations |
+| Enhanced for loop | Iterating through denominations |
+| Greedy Algorithm | Minimum currency breakdown |
+| Integer division (`/`) | Calculating counts |
+| Modulus (`%`) | Finding remainders |
+| Time conversion | Train arrival calculation |
+| Boolean | Yes/No parcel conditions |
+| `+=` | Updating priority score |
+| If-else-if | Assigning priority tiers |
+| Scanner | Taking runtime input |
+| `printf()` | Formatting time and decimal output |
+
+## Day 4 – Learning Summary
+
+Today I practised three real-world Java programming problems:
+
+1. Exact Change Coin and Note Minimum Breakdown.
+2. Train Arrival 24-Hour Time Addition with Day Wrap.
+3. Parcel Delivery Priority Lane Score Assigner.
+
+**Main Takeaways:**
+- Applied the greedy algorithm to currency distribution.
+- Used division and modulus for mathematical problem-solving.
+- Learned time conversion and 24-hour clock rollover.
+- Practised Boolean conditions and priority-based scoring.
+- Improved understanding of arrays, loops, and conditional statements.
+
+**Revision Goal:** Re-solve all three problems without referring to the original solutions and explain the logic behind each algorithm.
